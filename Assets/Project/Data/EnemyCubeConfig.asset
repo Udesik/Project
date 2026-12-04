@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 559fec7659134a3b19f1bc6037a6a667, type: 3}
+  m_Name: EnemyCubeConfig
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyConfig
+  _prefab: {fileID: 3684520182191607331, guid: c8ae8090ba3a12479bbe8a230cf47f85, type: 3}
+  _moveSpeed: 2.8
+  _damage: 10
+  _directionChangeDelay: 7
+  _errorPositionX: 0
+  _errorPositionY: 0
+  _scaleSpeed: 2
+  _minScale: 1
+  _maxScale: 4
+  _maxScaleDistance: 0.5
+  _scaleUpChance: 50
