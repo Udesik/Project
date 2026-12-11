@@ -8,6 +8,7 @@ public class CoinTaker : MonoBehaviour
     private int _count;
 
     public event Action<int> CoinTaked;
+    public int CountCoins => _count;
 
     private void OnCollisionEnter2D(Collision2D collision)
     {

@@ -8,8 +8,10 @@ public class WaveTimer : MonoBehaviour
     [SerializeField] private int _delay = 1;
 
     private int _waveTime;
+    private int _time;
 
     public event Action<float, float> Ticked;
+    public int Time => _time;
 
     private void OnEnable()
     {
@@ -34,6 +36,7 @@ public class WaveTimer : MonoBehaviour
         for (int i = _waveTime; i > 0; i--)
         {
             Ticked?.Invoke(i, _waveTime);
+            _time++;
 
             yield return delay;
         }

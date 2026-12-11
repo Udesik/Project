@@ -3,11 +3,15 @@ using UnityEngine;
 
 public class WaveScaler : MonoBehaviour
 {
-    public void Scale(float difficultyMultiplier, in List<Enemy> enemies)
+    [SerializeField] private Transform _target;
+
+    public Dictionary<Enemy, EnemyConfig> Scale(float difficultyMultiplier, Dictionary<Enemy, EnemyConfig> enemies)
     {
-        for (int i = 0; i < enemies.Count; i++)
+        foreach ( var (enemy, config) in enemies)
         {
-            
+            enemy.Initialize(config.CreateStats(difficultyMultiplier), _target);
         }
+
+        return enemies;
     }
 }

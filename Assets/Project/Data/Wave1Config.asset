@@ -14,4 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaveConfig
   _countAddEnemies: 2
   _difficultyMultiplier: 1
-  _time: 100
+  _time: 10
