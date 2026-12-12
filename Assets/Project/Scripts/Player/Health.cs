@@ -29,7 +29,9 @@ public class Health : MonoBehaviour
             Died?.Invoke();
             Changed?.Invoke(0, _maxHealth);
         }
-
-        Changed?.Invoke(_health, _maxHealth);
+        else
+        {
+            Changed?.Invoke(_health, _maxHealth);
+        }
     }
 }

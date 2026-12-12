@@ -5,7 +5,6 @@ using UnityEngine;
 
 public class Waver : MonoBehaviour
 {
-    [SerializeField] List<EnemyConfig> _enemyConfigs;
     [SerializeField] List<WaveConfig> _waveConfigs;
     [SerializeField] private WaveSpawner _waveSpawner;
     [SerializeField] private WaveScaler _waveScaler;
@@ -27,7 +26,7 @@ public class Waver : MonoBehaviour
         {
             WaveConfig waveConfig = _waveConfigs[i];
 
-            foreach (var (enemy, config) in _waveSpawner.Spawn(waveConfig.CountAddEnemies, _enemyConfigs))
+            foreach (var (enemy, config) in _waveSpawner.Spawn(waveConfig.CountAddEnemies, waveConfig.ApprovedEnemyConfigs))
             {
                 if (enemy != null)
                 {

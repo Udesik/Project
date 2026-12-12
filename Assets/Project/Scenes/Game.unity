@@ -3005,6 +3005,7 @@ GameObject:
   - component: {fileID: 1978823612}
   - component: {fileID: 1978823613}
   - component: {fileID: 1978823614}
+  - component: {fileID: 1978823615}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -3280,7 +3281,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Saver
   _waveTimer: {fileID: 519420035}
   _coinTaker: {fileID: 1978823612}
-  _player: {fileID: 1978823610}
 --- !u!114 &1978823614
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3293,7 +3293,21 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9efe073ef3ac39afdafa45a8a3516c13, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Ender
+--- !u!114 &1978823615
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1978823601}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 878163b0948927967b745838d46a02e9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GameOverOrchestrator
   _player: {fileID: 1978823610}
+  _saver: {fileID: 1978823613}
+  _ender: {fileID: 1978823614}
 --- !u!1 &2086748172
 GameObject:
   m_ObjectHideFlags: 0

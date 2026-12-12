@@ -12,6 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a5976b82b260a3abdac132e209e7e81a, type: 3}
   m_Name: Wave2Config
   m_EditorClassIdentifier: Assembly-CSharp::WaveConfig
-  _countAddEnemies: 0
+  _countAddEnemies: 1
+  _approvedEnemyConfigs:
+  - {fileID: 11400000, guid: ff9859fca7033b6b3aa61291bb9eeb72, type: 2}
   _difficultyMultiplier: 2
   _time: 30

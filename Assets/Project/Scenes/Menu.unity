@@ -519,8 +519,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ScoreAchive
   _text: {fileID: 1028202661}
-  _scoreKey: Score
-  _timeKey: Time
+  _scoreKey: coins
+  _timeKey: time
 --- !u!1 &1476660196
 GameObject:
   m_ObjectHideFlags: 0
