@@ -47,5 +47,7 @@ public class Waver : MonoBehaviour
 
             yield return new WaitForSeconds(_currentTime);
         }
+
+        TimerStarting?.Invoke(1000);
     }
 }

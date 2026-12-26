@@ -18,7 +18,7 @@ MonoBehaviour:
   _directionChangeDelay: 7
   _errorPositionX: 0
   _errorPositionY: 0
-  _scaleSpeed: 2
+  _scaleSpeed: 1.5
   _minScale: 1
   _maxScale: 4
   _maxScaleDistance: 0.5

@@ -15,5 +15,5 @@ MonoBehaviour:
   _countAddEnemies: 1
   _approvedEnemyConfigs:
   - {fileID: 11400000, guid: ff9859fca7033b6b3aa61291bb9eeb72, type: 2}
-  _difficultyMultiplier: 2
+  _difficultyMultiplier: 1
   _time: 30

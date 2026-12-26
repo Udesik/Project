@@ -10,6 +10,6 @@ public class ScoreAchive : MonoBehaviour
 
     private void Start()
     {
-        _text.text = $"{PlayerPrefs.GetInt(_scoreKey)} за {PlayerPrefs.GetInt(_timeKey)} сек.";
+        _text.text = $"{PlayerPrefs.GetInt(_scoreKey)} монет за {PlayerPrefs.GetInt(_timeKey)} сек.";
     }
 }
