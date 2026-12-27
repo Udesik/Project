@@ -7,6 +7,8 @@ public class Coin : MonoBehaviour
     [SerializeField] private float _spreadX;
     [SerializeField] private float _spreadY;
 
+    [SerializeField] private AudioClip _sound = null;
+
     public event Action<Coin> Taked;
 
     private void Start()
@@ -18,6 +20,7 @@ public class Coin : MonoBehaviour
     {
         Taked?.Invoke(this);
 
+        PlaySound();
         ChangePosition();
     }
 
@@ -28,5 +31,16 @@ public class Coin : MonoBehaviour
             Random.Range(-_spreadY, _spreadY), 
             0
         );
+    }
+
+    private void PlaySound()
+    {
+        AudioSource source = GetComponent<AudioSource>();
+
+        if (source != null && _sound != null)
+        {
+            source.PlayOneShot(_sound);
+            Debug.Log("df");
+        }
     }
 }
