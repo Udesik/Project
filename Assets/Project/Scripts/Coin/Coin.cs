@@ -11,8 +11,19 @@ public class Coin : MonoBehaviour
 
     public event Action<Coin> Taked;
 
+    private AudioSource _audioSource;
+
     private void Start()
     {
+        if (TryGetComponent(out AudioSource audioSource) == false)
+        {
+            throw new InvalidOperationException();
+        }
+        else
+        {
+            _audioSource = audioSource;
+        }
+
         ChangePosition();
     }
 
@@ -35,12 +46,9 @@ public class Coin : MonoBehaviour
 
     private void PlaySound()
     {
-        AudioSource source = GetComponent<AudioSource>();
-
-        if (source != null && _sound != null)
+        if (_audioSource != null && _sound != null)
         {
-            source.PlayOneShot(_sound);
-            Debug.Log("df");
+            _audioSource.PlayOneShot(_sound);
         }
     }
 }
